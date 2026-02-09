@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classic Pancakes | Cooking Blog</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Custom CSS for hero section and image sizing */
+        .hero {
+            background-color: #e8f5e9; /* Light green background color */
+            height: 40vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: #333;
+            padding: 2rem 0;
+        }
+        
+        .hero h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+        
+        .hero .lead {
+            font-size: 1.25rem;
+            margin-bottom: 2rem;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        /* Fixed image sizes */
+        .recipe-image {
+            height: 400px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+        
+        .related-recipe-img {
+            width: 80px;
+            height: 80px;
+            object-fit: cover;
+            border-radius: 4px;
+        }
+        
+        /* Section styling */
+        .section-padding {
+            padding: 60px 0;
+        }
+        
+        .recipe-meta-box {
+            background-color: #f8f9fa;
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+        }
+        
+        .recipe-meta-box .row > div {
+            text-align: center;
+            padding: 0.75rem;
+        }
+        
+        .recipe-meta-box i {
+            font-size: 1.5rem;
+            color: #28a745;
+            margin-bottom: 0.5rem;
+        }
+        
+        .recipe-section {
+            margin-bottom: 2rem;
+        }
+        
+        .recipe-section h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #f8f9fa;
+        }
+        
+        .rating {
+            font-size: 1.5rem;
+            color: #ddd;
+        }
+        
+        .rating i:hover {
+            color: #ffc107;
+            cursor: pointer;
+        }
+        
+        /* Footer styling */
+        footer {
+            background-color: #343a40;
+            color: white;
+            padding: 50px 0 20px;
+        }
+        
+        footer h5 {
+            color: white;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+        
+        footer p, footer a {
+            color: #adb5bd;
+        }
+        
+        footer a:hover {
+            color: white;
+        }
+        
+        .social-icons a {
+            color: white;
+            margin-right: 15px;
+            font-size: 1.2rem;
+        }
+        
+        .social-icons a:hover {
+            color: #28a745;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-success" href="index.html">
+                <i class="fas fa-utensils me-2"></i>Taste & Tells
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="recipes.html">Recipes</a></li>
+                    <li class="nav-item"><a class="nav-link" href="categories.html">Categories</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="admin/login.html"><i class="fas fa-user-cog me-1"></i>Login</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero hero-detail">
+        <div class="container">
+            <h1>Classic Pancakes</h1>
+            <p class="lead">Fluffy and delicious pancakes perfect for breakfast</p>
+            <a href="#recipe" class="btn btn-success btn-lg mt-3">View Recipe</a>
+        </div>
+    </section>
+
+    <section id="recipe" class="section-padding">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8">
+                    <img src="image/recipe-1.jpg" class="img-fluid rounded recipe-image" alt="Classic Pancakes">
+                    
+                    <div class="recipe-meta-box">
+                        <div class="row">
+                            <div class="col-3">
+                                <i class="fas fa-clock"></i>
+                                <div>Prep Time</div>
+                                <strong>10 min</strong>
+                            </div>
+                            <div class="col-3">
+                                <i class="fas fa-fire"></i>
+                                <div>Cook Time</div>
+                                <strong>15 min</strong>
+                            </div>
+                            <div class="col-3">
+                                <i class="fas fa-utensils"></i>
+                                <div>Servings</div>
+                                <strong>4</strong>
+                            </div>
+                            <div class="col-3">
+                                <i class="fas fa-signal"></i>
+                                <div>Difficulty</div>
+                                <strong>Easy</strong>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="recipe-section">
+                        <h3>Ingredients</h3>
+                        <ul>
+                            <li>1 cup all-purpose flour</li>
+                            <li>2 tbsp sugar</li>
+                            <li>2 tsp baking powder</li>
+                            <li>1/2 tsp salt</li>
+                            <li>1 cup milk</li>
+                            <li>1 large egg</li>
+                            <li>2 tbsp melted butter</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="recipe-section">
+                        <h3>Instructions</h3>
+                        <ol>
+                            <li>In a bowl, mix flour, sugar, baking powder, and salt.</li>
+                            <li>In another bowl, whisk milk, egg, and melted butter.</li>
+                            <li>Combine wet and dry ingredients until just mixed.</li>
+                            <li>Pour 1/4 cup batter onto a hot griddle for each pancake.</li>
+                            <li>Cook until bubbles form, then flip and cook until golden.</li>
+                            <li>Serve with maple syrup and fresh berries.</li>
+                        </ol>
+                    </div>
+                    
+                    <div id="rating-message"></div>
+                    <div class="mt-4">
+                        <h5>Rate this recipe:</h5>
+                        <div class="rating">
+                            <i class="fas fa-star rating-star text-muted" data-recipe-id="1" data-rating="1"></i>
+                            <i class="fas fa-star rating-star text-muted" data-recipe-id="1" data-rating="2"></i>
+                            <i class="fas fa-star rating-star text-muted" data-recipe-id="1" data-rating="3"></i>
+                            <i class="fas fa-star rating-star text-muted" data-recipe-id="1" data-rating="4"></i>
+                            <i class="fas fa-star rating-star text-muted" data-recipe-id="1" data-rating="5"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="card">
+                        <div class="card-body">
+                            <h5 class="card-title">Related Recipes</h5>
+                            <div class="d-flex mb-3">
+                                <img src="image/recipe-4.jpg" class="img-thumbnail me-3 related-recipe-img" alt="French Toast">
+                                <div>
+                                    <h6><a href="recipe-detail.html">French Toast</a></h6>
+                                    <small class="text-muted">Classic French toast with cinnamon and vanilla</small>
+                                </div>
+                            </div>
+                            <div class="d-flex mb-3">
+                                <img src="image/recipe-7.jpg" class="img-thumbnail me-3 related-recipe-img" alt="Waffles">
+                                <div>
+                                    <h6><a href="recipe-detail.html">Waffles</a></h6>
+                                    <small class="text-muted">Crispy waffles with maple syrup</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card mt-4">
+                        <div class="card-body">
+                            <h5 class="card-title">Categories</h5>
+                            <a href="recipes.html" class="d-block mb-2 text-decoration-none">Breakfast</a>
+                            <a href="recipes.html" class="d-block mb-2 text-decoration-none">Lunch</a>
+                            <a href="recipes.html" class="d-block mb-2 text-decoration-none">Dinner</a>
+                            <a href="recipes.html" class="d-block text-decoration-none">Dessert</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5>Taste & Tells</h5>
+                    <p>Discover delicious recipes and cooking tips from around the world.</p>
+                    <div class="social-icons mt-3">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="index.html">Home</a></li>
+                        <li class="mb-2"><a href="recipes.html">Recipes</a></li>
+                        <li class="mb-2"><a href="blog.html">Blog</a></li>
+                        <li class="mb-2"><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Newsletter</h5>
+                    <p>Subscribe to get the latest recipes and cooking tips.</p>
+                    <form id="newsletter-form" class="mt-3">
+                        <div class="input-group">
+                            <input type="email" class="form-control" placeholder="Your email" required>
+                            <button class="btn btn-success" type="submit">Subscribe</button>
+                        </div>
+                        <div id="newsletter-message" class="mt-2"></div>
+                    </form>
+                </div>
+            </div>
+            <hr class="bg-secondary my-4">
+            <div class="text-center">
+                <p class="mb-0">&copy; 2025 Taste & Tells. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Newsletter form submission
+        document.addEventListener('DOMContentLoaded', function() {
+            const newsletterForm = document.getElementById('newsletter-form');
+            if (newsletterForm) {
+                newsletterForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    const messageDiv = document.getElementById('newsletter-message');
+                    
+                    // Simulate form submission
+                    messageDiv.innerHTML = '<div class="alert alert-success">Thank you for subscribing!</div>';
+                    this.reset();
+                    
+                    // Clear message after 5 seconds
+                    setTimeout(() => {
+                        messageDiv.innerHTML = '';
+                    }, 5000);
+                });
+            }
+            
+            // Recipe rating system
+            const ratingStars = document.querySelectorAll('.rating-star');
+            if (ratingStars.length > 0) {
+                ratingStars.forEach(star => {
+                    star.addEventListener('click', function() {
+                        const recipeId = this.dataset.recipeId;
+                        const rating = this.dataset.rating;
+                        const messageDiv = document.getElementById('rating-message');
+                        
+                        // Update star display
+                        ratingStars.forEach(s => {
+                            if (s.dataset.rating <= rating) {
+                                s.classList.add('text-warning');
+                                s.classList.remove('text-muted');
+                            } else {
+                                s.classList.remove('text-warning');
+                                s.classList.add('text-muted');
+                            }
+                        });
+                        
+                        // Show thank you message
+                        messageDiv.innerHTML = '<div class="alert alert-success">Thank you for rating this recipe!</div>';
+                        
+                        // Clear message after 5 seconds
+                        setTimeout(() => {
+                            messageDiv.innerHTML = '';
+                        }, 5000);
+                    });
+                });
+            }
+        });
+    </script>
+</body>
+</html>
